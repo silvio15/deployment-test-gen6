@@ -1,0 +1,6 @@
+# u datoteku uključujemo sve datoteke koje ne želimo uploadti na github 
+#node paketi
+node_modules/
+
+#build izlaz
+dist/
